@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PermissionRequest": [
+      { "matcher": "*", "hooks": [{ "type": "command", "command": "python /path/to/claude-code-ops/hooks/permission_guard.py" }] }
+    ],
+    "SessionStart": [
+      { "hooks": [
+        { "type": "command", "command": "python /path/to/claude-code-ops/hooks/shared_memory.py hook" },
+        { "type": "command", "command": "python /path/to/claude-code-ops/recovery/checkpoint.py hook session-start" }
+      ] }
+    ],
+    "PreCompact": [
+      { "hooks": [{ "type": "command", "command": "python /path/to/claude-code-ops/recovery/checkpoint.py hook pre-compact" }] }
+    ]
+  }
+}

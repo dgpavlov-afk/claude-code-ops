@@ -1,0 +1,42 @@
+{
+  "schema": "video-passport/1",
+  "episode_id": "ep01",
+  "project_root": "episode",
+  "status": "rendering",
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "prompt": "...",
+      "model": "local",
+      "jobs": [],
+      "outputs": [
+        {
+          "kind": "video",
+          "path": "shots/S01.txt"
+        }
+      ],
+      "cost_usd": 0,
+      "status": "done",
+      "next_step": ""
+    },
+    {
+      "scene_id": "S02",
+      "prompt": "...",
+      "model": "local",
+      "jobs": [],
+      "outputs": [
+        {
+          "kind": "video",
+          "path": "shots/S02.txt"
+        }
+      ],
+      "cost_usd": 0,
+      "status": "planned",
+      "next_step": ""
+    }
+  ],
+  "costs": {},
+  "deliverables": [],
+  "next_step": "Render S02"
+}

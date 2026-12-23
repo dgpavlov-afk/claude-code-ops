@@ -1,0 +1,13 @@
+{
+  "project_roots": [
+    "/path/to/recovery/example"
+  ],
+  "excluded_roots": [],
+  "secret_patterns": [
+    ".env*",
+    "*.key",
+    "*.pem",
+    "*token*",
+    "*credential*"
+  ]
+}

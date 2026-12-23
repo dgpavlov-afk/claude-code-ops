@@ -1,0 +1,25 @@
+{
+  "schema": "video-production-state/1",
+  "updated_at": null,
+  "active": {
+    "project": "demo",
+    "episode": "ep01"
+  },
+  "projects": [
+    {
+      "id": "demo",
+      "status": "in production",
+      "root": "episode",
+      "episodes": [
+        {
+          "id": "ep01",
+          "status": "rendering",
+          "passport": "production/passports/ep01.json",
+          "next_step": "Render S02"
+        }
+      ]
+    }
+  ],
+  "sources": {},
+  "next_step": "Render S02"
+}
