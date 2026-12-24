@@ -56,4 +56,4 @@ Copy the parts you need from `settings.example.json` into `~/.claude/settings.js
 python tests/test_ops.py
 ```
 
-14 offline tests, all in temporary folders. They were run on Windows; the symlink branch for macOS and Linux has not been run yet.
+14 offline tests, all in temporary folders. GitHub Actions runs them on Linux and Windows after every push. macOS has not been tried.
